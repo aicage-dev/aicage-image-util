@@ -1,4 +1,4 @@
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 
 LABEL org.opencontainers.image.title="aicage-image-util credential agent" \
       org.opencontainers.image.description="Credential-agent sidecar for aicage" \
